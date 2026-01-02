@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import Navbar from "./compnent/Navbar";
+import {BgText} from "@/app/compnent/BgText"
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -25,8 +27,13 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        className={`${geistSans.variable} ${geistMono.variable} antialiased bg-black `} 
       >
+       
+       <div className="w-full relative flex items-center justify-center">
+         <Navbar  />
+         {/* <BgText/> */}
+       </div>
         {children}
       </body>
     </html>

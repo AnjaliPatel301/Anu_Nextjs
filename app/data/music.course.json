@@ -1,0 +1,70 @@
+{
+  "carts": [
+      
+        
+        {
+          "id": 1,
+          "title": "Golden Shoes Woman",
+          "price": 49.99,
+          "quantity": 5,
+          "total": 249.95000000000002,
+          "discountPercentage": 1.64,
+          "discountedTotal": 245.85,
+          "thumbnail": "https://cdn.dummyjson.com/products/images/womens-shoes/Golden%20Shoes%20Woman/thumbnail.png"
+        },
+        {
+          "id": 2,
+          "title": "Strawberry",
+          "price": 3.99,
+          "quantity": 5,
+          "total": 19.950000000000003,
+          "discountPercentage": 4.6,
+          "discountedTotal": 19.03,
+          "thumbnail": "https://cdn.dummyjson.com/products/images/groceries/Strawberry/thumbnail.png"
+        },
+        {
+          "id": 3,
+          "title": "Green and Black Glasses",
+          "price": 34.99,
+          "quantity": 5,
+          "total": 174.95000000000002,
+          "discountPercentage": 4.34,
+          "discountedTotal": 167.36,
+          "thumbnail": "https://cdn.dummyjson.com/products/images/sunglasses/Green%20and%20Black%20Glasses/thumbnail.png"
+        },
+        {
+          "id":4,
+          "title": "Ice Cube Tray",
+          "price": 5.99,
+          "quantity": 2,
+          "total": 11.98,
+          "discountPercentage": 8.25,
+          "discountedTotal": 10.99,
+          "thumbnail": "https://cdn.dummyjson.com/products/images/kitchen-accessories/Ice%20Cube%20Tray/thumbnail.png"
+        }
+     ,
+        {
+          "id": 5,
+          "title": "iPhone 12 Silicone Case with MagSafe Plum",
+          "price": 29.99,
+          "quantity": 2,
+          "total": 59.98,
+          "discountPercentage": 14.68,
+          "discountedTotal": 51.17,
+          "thumbnail": "https://cdn.dummyjson.com/products/images/mobile-accessories/iPhone%2012%20Silicone%20Case%20with%20MagSafe%20Plum/thumbnail.png"
+        },
+        {
+          "id": 6,
+          "title": "Baseball Ball",
+          "price": 8.99,
+          "quantity": 5,
+          "total": 44.95,
+          "discountPercentage": 18.49,
+          "discountedTotal": 36.64,
+          "thumbnail": "https://cdn.dummyjson.com/products/images/sports-accessories/Baseball%20Ball/thumbnail.png"
+        }
+       
+   
+     
+  ]
+}
